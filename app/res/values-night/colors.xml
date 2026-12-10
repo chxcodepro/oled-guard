@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 深色：页面接近纯黑（OLED 上更省电），分组卡片略亮一层 -->
+<resources>
+    <color name="bg">#0D0E10</color>
+    <color name="group">#1A1C20</color>
+    <color name="field">#26292F</color>
+    <color name="divider">#2B2E35</color>
+    <color name="text">#EDEFF3</color>
+    <color name="text2">#A0A6B0</color>
+    <color name="accent">#6DD3BD</color>
+    <color name="accent_highlight">#666DD3BD</color>
+    <color name="warn">#F2B95C</color>
+    <color name="error">#FF8F86</color>
+</resources>

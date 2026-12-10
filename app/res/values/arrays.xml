@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 旧版 Xposed API 里 "android" 表示系统框架（system_server），LSPosed 会自动换成内部名 system -->
+    <string-array name="xposed_scope">
+        <item>android</item>
+    </string-array>
+</resources>

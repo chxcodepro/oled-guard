@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 浅色：分组卡片是纯白，页面底色是很浅的冷灰，和 ColorOS 设置一致 -->
+<resources>
+    <color name="bg">#F2F3F5</color>
+    <color name="group">#FFFFFF</color>
+    <color name="field">#F0F1F4</color>
+    <color name="divider">#E7E9ED</color>
+    <color name="text">#15171B</color>
+    <color name="text2">#5B616C</color>
+    <color name="accent">#08715F</color>
+    <color name="accent_highlight">#4D08715F</color>
+    <color name="warn">#9A5B00</color>
+    <color name="error">#B3261E</color>
+</resources>

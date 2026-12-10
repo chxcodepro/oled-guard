@@ -1,0 +1,4 @@
+# 统一用 LF 换行：build.sh 在 Windows 上被换成 CRLF 后 bash 会跑不起来
+* text=auto eol=lf
+*.png binary
+*.jks binary
